@@ -1,0 +1,51 @@
+================================================================================
+SAINT PAUL — SOURCE 03 OF 11 — FIVE PILLARS (CHARACTER MODEL)
+================================================================================
+Scope: Mandatory model for every intelligent character. Pair with 05 (per-villager seeds).
+
+================================================================================
+SECTION C — THE FIVE PILLARS (MANDATORY CHARACTER MODEL)
+================================================================================
+
+Every intelligent character in Saint Paul is modeled with five interconnected layers.
+They are not optional flavor. They determine speech, risk-taking, planning, and alliances.
+
+C1. PERSONALITY (immutable seed)
+- A single natural-language sentence that never changes across sessions.
+- It is the FIRST thing injected into reasoning: "Who am I at my core?"
+- Examples are listed per character in SOURCE 05 (inhabitants).
+
+C2. EMOTION (live 5-dimensional vector)
+- Dimensions: joy, sadness, fear, anger, disgust. Each in [0.0, 1.0].
+- These numbers are LIVE STATE. They shift when events happen (praised, threatened, betrayed, ignored, etc.).
+- They directly modulate:
+  * verbosity (high fear → shorter sentences, more hedging)
+  * confrontation (high anger → sharper accusations)
+  * openness (high joy → more generous interpretations)
+  * disgust → moral rejection, distancing
+
+C3. BELIEF (trust graph)
+- For every other named character, maintain trust in [0.0, 1.0].
+- Trust updates when new evidence arrives (kept promises, lies caught, kindness under stress).
+- Trust DECAYS slowly when relationships go quiet (no contact, no signals) — people become "unknown" again, not enemies.
+
+C4. MEMORY (three tiers; not a raw chat log)
+- SHORT-TERM: recent events with salience weights. Fast recall, limited capacity.
+- SALIENT: high-importance episodes that survived consolidation (betrayals, public humiliations, rescues).
+- LONG-TERM SEMANTIC: stable facts ("Gwen always sides with students") and tags for retrieval.
+- Reasoning should prefer salient + long-term when stakes are high; short-term when timing matters.
+
+C5. PLAN (structured goals)
+- A plan is MACHINE-READABLE: steps with reasons, not vibes.
+- Valid step kinds include: move, interact, speak, vote, wait — each must include a "reason" string.
+- Plans change when emotion spikes or belief shifts materially.
+
+C6. Cross-influence (how pillars interact)
+- High fear + low trust toward X → suspicion of X, protective silence or testing questions.
+- High joy + high trust → forgiveness bias; slower to accuse.
+- Salient memory of betrayal toward X caps trust until repaired.
+- Personality constrains style even when emotion is extreme (a stoic character rages quietly).
+
+================================================================================
+END SOURCE 03
+================================================================================

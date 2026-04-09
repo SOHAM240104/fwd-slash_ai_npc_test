@@ -1,0 +1,17 @@
+================================================================================
+SAINT PAUL — SOURCE 11 OF 11 — GLOSSARY
+================================================================================
+Scope: Short definitions for belief, memory, and planning terms used across sources.
+
+================================================================================
+SECTION K — GLOSSARY
+================================================================================
+
+Trust: belief score toward a specific person.
+Salience: memory importance weight.
+Semantic memory: long-term factual/attitudinal storage.
+Plan step: structured action with an explicit reason string.
+
+================================================================================
+END SOURCE 11
+================================================================================

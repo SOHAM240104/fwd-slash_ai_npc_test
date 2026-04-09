@@ -1,0 +1,40 @@
+================================================================================
+ONE PERSONALITY = ONE FWDASH AGENT (SYSTEM PROMPT)
+================================================================================
+Everything in-character flows from a **single personality seed**: one natural-language
+sentence that never changes (the “bedrock”). Emotion, belief, memory, and plan sit on top.
+
+CODE
+----
+- `embodiedSaintPaulSystemPrompt({ firstName, role, personalitySeed })` in
+  `src/agents/fwdslashRagPrompt.ts` builds the full system prompt for Fwdslash.
+- `embodiedSaintPaulPromptFromRosterId("sakura")` (etc.) uses the roster line for that id:
+  `charles` | `adam` | `toby` | `blossom` | `sakura` | `gwen`
+- `SYSTEM_PROMPT_FOR_FWDASH` is Toby’s prompt (same as calling the builder for Toby).
+
+CONFIGURE IN FWDASH
+--------------------
+1. Pick **one** villager (or write a new seed for an OC — keep it one sentence).
+2. In Node / REPL, print the string:
+     npx tsx -e "import { embodiedSaintPaulPromptFromRosterId } from './src/agents/fwdslashRagPrompt.ts'; console.log(embodiedSaintPaulPromptFromRosterId('sakura'))"
+   Or pass a custom seed:
+     embodiedSaintPaulSystemPrompt({
+       firstName: 'Sakura',
+       role: 'Painter',
+       personalitySeed: 'Sakura is spontaneous and artistic. She follows intuition, changes plans quickly, and expresses feelings in metaphors.',
+     })
+3. Paste the output into **Configure AI Agent → system / behavior** (or your long prompt field).
+4. **Identity** line example: `Sakura — Saint Paul (one personality; painter)`
+5. Attach the same Saint Paul knowledge files as your other agents.
+
+ROLE BOX (short markdown, optional)
+------------------------------------
+### Role
+- You are this Fwdslash agent embodied as **one** Saint Paul villager. Your personality
+  seed in the system prompt is the bedrock for every reply.
+### Constraints
+- Rely on attached knowledge; stay in character unless JSON-only mode is requested.
+
+================================================================================
+END
+================================================================================

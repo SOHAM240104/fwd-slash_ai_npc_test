@@ -1,0 +1,34 @@
+================================================================================
+SAINT PAUL — KNOWLEDGE SOURCES INDEX (FWDASH / RAG)
+================================================================================
+Upload each numbered .txt below as its own file source (each can be up to ~20MB).
+Together they replace a single giant document: retrieval stays scoped per topic.
+
+SUGGESTED ORDER (optional; all are additive)
+  00  This index (optional upload — helps the model see the map of your library)
+  01  Authority, ground truth, dialogue vs JSON output modes
+  02  Setting: village scale, landmarks, tone, technology
+  03  Five pillars: personality, emotion, belief, memory, plan, cross-influence
+  04  Social rules: reputation, gossip, hospitality, fairness
+  05  Inhabitants: all six villagers (personality seeds, voice, motivations)
+  06  Relationship defaults between villagers
+  07  Game integrations: Pacman ghost JSON, social deduction / voting
+  08  Safety and content boundaries (PG-13, harm refusal)
+  09  Example voice lines (samples only — not canon events)
+  10  Fwdslash embodied agent (Toby Postman) + code ids
+  11  Glossary (trust, salience, semantic memory, plan step)
+
+ALSO IN THIS FOLDER (use as you prefer)
+  saint-paul-world-rules.txt     Full merged document (same canon; backup / one-shot upload)
+  fwdslash-system-prompt-full.txt   Toby bot — system prompt (mirror of code export)
+  fwdslash-system-prompt-village-guide.txt  Second agent — Village Guide (not first-person Toby)
+  fwdslash-create-agent-village-guide-not-toby.txt  Fwdslash “Create agent” copy-paste for that guide
+  fwdslash-one-personality-prompt-howto.txt  Build system prompt from one personality (code + Fwdslash)
+  fwdslash-general-configurations.txt  Dashboard identity / role / greeting hints
+  fwdslash-text-source-paste.txt       Short single “Text” field paste (condensed)
+
+TIP: If retrieval confuses sections, upload fewer files first (e.g. 01–05 + 10), then add the rest.
+
+================================================================================
+END INDEX
+================================================================================
